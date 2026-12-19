@@ -1,6 +1,6 @@
 import React from 'react';
 import { ArrowDown, Mail, FileText } from 'lucide-react';
-import { GithubIcon, LinkedinIcon } from './Icons';
+import { GithubIcon, LinkedinIcon, LeetCodeIcon } from './Icons';
 import { personalInfo } from '../data/portfolioData';
 
 export default function Hero() {
@@ -94,6 +94,15 @@ export default function Hero() {
                 aria-label="LinkedIn Profile"
               >
                 <LinkedinIcon size={20} />
+              </a>
+              <a
+                href={personalInfo.leetcode}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="p-3 rounded-2xl bg-[#ffffff] border border-[#e8dfd5] text-[#5c544d] hover:text-[#1f1c19] hover:border-[#c5b19e] hover:bg-[#f5f0e8] transition-all hover:-translate-y-0.5 shadow-sm"
+                aria-label="LeetCode Profile"
+              >
+                <LeetCodeIcon size={20} />
               </a>
               <a
                 href={`mailto:${personalInfo.email}`}

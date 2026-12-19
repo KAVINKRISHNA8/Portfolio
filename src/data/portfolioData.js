@@ -12,7 +12,16 @@ export const personalInfo = {
   github: "https://github.com/KAVINKRISHNA8",
   githubHandle: "KAVINKRISHNA8",
   linkedin: "https://www.linkedin.com/in/kavin-krishna-5619b4420/",
+  leetcode: "https://leetcode.com/u/KAVINKRISHNA-MS/",
+  leetcodeHandle: "KAVINKRISHNA-MS",
   availableForHire: true,
+};
+
+export const leetcodeStats = {
+  username: "KAVINKRISHNA-MS",
+  profileUrl: "https://leetcode.com/u/KAVINKRISHNA-MS/",
+  solved: "255+",
+  acceptanceRate: "60.08%",
 };
 
 export const navLinks = [
@@ -51,7 +60,8 @@ export const architectureMetrics = [
   { label: "Microservices Architected", value: "9+", detail: "Real-time AGMARKNET Sync" },
   { label: "Enterprise Modules", value: "4", detail: "HRMS Shift, Payroll & Claims" },
   { label: "Containerization", value: "100%", detail: "Docker & Docker Compose" },
-  { label: "Security Layer", value: "JWT + RBAC", detail: "Stateless Authorization" }
+  { label: "Security Layer", value: "JWT + RBAC", detail: "Stateless Authorization" },
+  { label: "LeetCode", value: "255+", detail: "60.08% Acceptance Rate" }
 ];
 
 export const skillCategories = [

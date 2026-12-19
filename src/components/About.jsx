@@ -1,6 +1,7 @@
 import React from 'react';
-import { Server, Layout, ShieldCheck, Database, Cpu, Award, Layers } from 'lucide-react';
-import { personalInfo, focusPillars } from '../data/portfolioData';
+import { Server, Layout, ShieldCheck, Database, Cpu, Award, Layers, ExternalLink } from 'lucide-react';
+import { personalInfo, focusPillars, leetcodeStats } from '../data/portfolioData';
+import { LeetCodeIcon } from './Icons';
 
 const iconMap = {
   Server: Server,
@@ -160,6 +161,20 @@ export default function About() {
                     <div className="h-full bg-gradient-to-r from-emerald-600 to-[#1f1c19] rounded-full w-[95%]"></div>
                   </div>
                 </div>
+
+                {/* LeetCode Acceptance Rate */}
+                <div>
+                  <div className="flex justify-between text-sm mb-1.5">
+                    <span className="text-[#5c544d] font-medium">LeetCode Acceptance Rate</span>
+                    <span className="text-[#1f1c19] font-mono font-bold">{leetcodeStats.acceptanceRate}</span>
+                  </div>
+                  <div className="h-2 w-full bg-[#ede5dc] rounded-full overflow-hidden border border-[#e8dfd5]">
+                    <div
+                      className="h-full bg-gradient-to-r from-[#b89f8a] to-[#1f1c19] rounded-full"
+                      style={{ width: leetcodeStats.acceptanceRate }}
+                    ></div>
+                  </div>
+                </div>
               </div>
 
               {/* Bottom Quick Metric Pills */}
@@ -173,6 +188,29 @@ export default function About() {
                   <div className="text-[11px] text-[#6b6158] mt-0.5">HRMS Platform</div>
                 </div>
               </div>
+
+              {/* LeetCode Profile Strip */}
+              <a
+                href={leetcodeStats.profileUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-3 flex items-center justify-between p-3.5 rounded-xl bg-[#fbf9f5] border border-[#e8dfd5] hover:border-[#c5b19e] hover:bg-[#f5f0e8] transition-colors group"
+              >
+                <div className="flex items-center gap-3">
+                  <div className="w-9 h-9 rounded-lg bg-[#ffffff] border border-[#ded3c6] flex items-center justify-center text-[#1f1c19] shrink-0">
+                    <LeetCodeIcon size={18} />
+                  </div>
+                  <div>
+                    <div className="text-sm font-bold font-mono text-[#1f1c19]">
+                      {leetcodeStats.solved} Solved
+                    </div>
+                    <div className="text-[11px] text-[#6b6158] font-mono">
+                      LeetCode • @{leetcodeStats.username}
+                    </div>
+                  </div>
+                </div>
+                <ExternalLink size={15} className="text-[#8c8278] group-hover:text-[#1f1c19] transition-colors shrink-0" />
+              </a>
 
             </div>
           </div>

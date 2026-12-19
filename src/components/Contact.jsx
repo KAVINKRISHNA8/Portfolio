@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { Mail, Copy, Check, Send, MapPin, ExternalLink, AlertCircle, Loader2 } from 'lucide-react';
-import { GithubIcon, LinkedinIcon } from './Icons';
-import { personalInfo } from '../data/portfolioData';
+import { GithubIcon, LinkedinIcon, LeetCodeIcon } from './Icons';
+import { personalInfo, leetcodeStats } from '../data/portfolioData';
 
 export default function Contact() {
   const [formData, setFormData] = useState({
@@ -175,6 +175,21 @@ export default function Contact() {
                     <span className="text-sm font-medium">LinkedIn</span>
                   </div>
                   <ExternalLink size={14} className="text-[#8c8278]" />
+                </a>
+
+                <a
+                  href={personalInfo.leetcode}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center justify-between p-3.5 rounded-xl bg-[#fbf9f5] border border-[#e8dfd5] hover:border-[#c5b19e] hover:text-[#1f1c19] transition-all text-[#5c544d]"
+                >
+                  <div className="flex items-center gap-3">
+                    <LeetCodeIcon size={18} />
+                    <span className="text-sm font-medium">LeetCode</span>
+                  </div>
+                  <span className="text-xs font-mono text-[#8c8278]">
+                    {leetcodeStats.solved} • {leetcodeStats.acceptanceRate}
+                  </span>
                 </a>
 
                 <div className="flex items-center gap-3 p-3.5 rounded-xl bg-[#fbf9f5] border border-[#e8dfd5] text-[#5c544d]">

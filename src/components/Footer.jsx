@@ -1,6 +1,6 @@
 import React from 'react';
 import { ArrowUp, Mail } from 'lucide-react';
-import { GithubIcon, LinkedinIcon } from './Icons';
+import { GithubIcon, LinkedinIcon, LeetCodeIcon } from './Icons';
 import { personalInfo } from '../data/portfolioData';
 
 export default function Footer() {
@@ -47,6 +47,15 @@ export default function Footer() {
               aria-label="LinkedIn Profile"
             >
               <LinkedinIcon size={16} />
+            </a>
+            <a
+              href={personalInfo.leetcode}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="p-2.5 rounded-xl bg-[#ffffff] border border-[#e8dfd5] text-[#5c544d] hover:text-[#1f1c19] hover:border-[#c5b19e] hover:bg-[#eae2d7] transition-colors shadow-sm"
+              aria-label="LeetCode Profile"
+            >
+              <LeetCodeIcon size={16} />
             </a>
             <a
               href={`mailto:${personalInfo.email}`}
