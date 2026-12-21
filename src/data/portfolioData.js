@@ -141,6 +141,23 @@ export const projects = [
     techStack: ["Java 17", "Spring Boot 3", "React 18", "Docker", "Docker Compose", "JWT", "REST APIs", "MySQL"],
     githubUrl: "https://github.com/KAVINKRISHNA8",
     liveUrl: "#contact"
+  },
+  {
+    id: "human-detector-faces",
+    title: "Human Detector & Named Face Recognition System",
+    subtitle: "Real-Time Detection, Recognition & Desktop Monitoring (v5.0)",
+    year: "2026",
+    badge: "Computer Vision / AI",
+    description: "A Python desktop application combining YOLOv8s person detection with DeepFace Facenet512 facial recognition for real-time webcam and video-file monitoring, named alerts, and persistent logging.",
+    keyPoints: [
+      "Integrated YOLOv8s (ultralytics) with DeepFace Facenet512 and SSD face detection using cosine similarity matching (0.35 threshold) and sticky multi-frame label smoothing.",
+      "Built a custom Tkinter monitoring UI with live webcam and video file support, multi-sample person registration (camera capture or image upload), FPS/count telemetry, and keyboard shortcuts.",
+      "Implemented MySQL persistence (mysql-connector-python) with automatic JSON fallback logging when offline and one-click CSV export.",
+      "Added threaded async recognition and logging, face-size/edge accuracy guards, and automated first-seen session screenshots."
+    ],
+    techStack: ["Python", "YOLOv8s", "DeepFace", "Facenet512", "OpenCV", "Tkinter", "MySQL", "JSON / CSV"],
+    githubUrl: "https://github.com/KAVINKRISHNA8/human_detector_faces",
+    liveUrl: "#contact"
   }
 ];
 
