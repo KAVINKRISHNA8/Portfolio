@@ -146,6 +146,18 @@ export const projects = [
 
 export const certifications = [
   {
+    title: "SQL Associate",
+    issuer: "DataCamp",
+    year: "2026",
+    issuedDate: "December 2, 2026",
+    credentialId: "SQA0013088200147",
+    category: "Database",
+    badge: "Certification",
+    description: "Official DataCamp SQL Associate certification awarded to Kavin Krishna M S on December 2, 2026.",
+    pdfUrl: "/certificates/SQA0013088200147.pdf",
+    downloadName: "DataCamp-SQL-Associate-SQA0013088200147.pdf"
+  },
+  {
     title: "Microsoft Learn: Cybersecurity Fundamentals",
     issuer: "Microsoft Learn",
     year: "2025",

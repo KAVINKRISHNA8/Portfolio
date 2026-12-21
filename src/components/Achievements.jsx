@@ -1,8 +1,9 @@
 import React from 'react';
-import { Award, ShieldCheck, Cpu, Smartphone, Trophy, CheckCircle2 } from 'lucide-react';
+import { Award, ShieldCheck, Cpu, Smartphone, Trophy, CheckCircle2, Database, FileText, Download } from 'lucide-react';
 import { certifications } from '../data/portfolioData';
 
 const iconByCategory = {
+  Database: Database,
   Security: ShieldCheck,
   'Data Science': Cpu,
   'Mobile Systems': Smartphone,
@@ -56,6 +57,35 @@ export default function Achievements() {
                   <p className="text-[#5c544d] text-xs sm:text-sm leading-relaxed mb-4">
                     {item.description}
                   </p>
+
+                  {item.credentialId && (
+                    <div className="mb-4 inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-[#fbf9f5] border border-[#e8dfd5] text-[11px] font-mono text-[#6b6158]">
+                      <span className="text-[#8c7b6c]">ID:</span>
+                      <span className="text-[#1f1c19] font-semibold">{item.credentialId}</span>
+                    </div>
+                  )}
+
+                  {item.pdfUrl && (
+                    <div className="mb-4 flex flex-wrap items-center gap-2.5">
+                      <a
+                        href={item.pdfUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-[#1f1c19] hover:bg-[#38332e] text-[#fbf9f5] text-xs font-semibold transition-colors shadow-sm"
+                      >
+                        <FileText size={14} />
+                        <span>View PDF</span>
+                      </a>
+                      <a
+                        href={item.pdfUrl}
+                        download={item.downloadName || true}
+                        className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-[#f5f0e8] hover:bg-[#eae2d7] text-[#1f1c19] border border-[#ded3c6] hover:border-[#c5b19e] text-xs font-semibold transition-colors"
+                      >
+                        <Download size={14} />
+                        <span>Download</span>
+                      </a>
+                    </div>
+                  )}
                 </div>
 
                 <div className="pt-3 border-t border-[#e8dfd5] flex items-center justify-between">
