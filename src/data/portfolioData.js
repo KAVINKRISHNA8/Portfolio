@@ -78,7 +78,7 @@ export const skillCategories = [
   {
     title: "Programming Languages",
     icon: "Code2",
-    skills: ["Java", "Python", "JavaScript", "SQL"]
+    skills: ["Java", "JavaScript", "SQL"]
   },
   {
     title: "Databases & Storage",
