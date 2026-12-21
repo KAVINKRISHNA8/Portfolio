@@ -1,5 +1,5 @@
 import React from 'react';
-import { Award, ShieldCheck, Cpu, Smartphone, Trophy, CheckCircle2, Database, FileText, Download, Sparkles, Code2, Globe, ExternalLink } from 'lucide-react';
+import { Award, ShieldCheck, Cpu, Smartphone, Trophy, CheckCircle2, Database, FileText, Sparkles, Code2, Globe, ExternalLink } from 'lucide-react';
 import { certifications } from '../data/portfolioData';
 
 const iconByCategory = {
@@ -79,14 +79,6 @@ export default function Achievements() {
                         <FileText size={14} />
                         <span>View PDF</span>
                       </a>
-                      <a
-                        href={item.pdfUrl}
-                        download={item.downloadName || true}
-                        className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-[#f5f0e8] hover:bg-[#eae2d7] text-[#1f1c19] border border-[#ded3c6] hover:border-[#c5b19e] text-xs font-semibold transition-colors"
-                      >
-                        <Download size={14} />
-                        <span>Download</span>
-                      </a>
                       {item.verifyUrl && (
                         <a
                           href={item.verifyUrl}
@@ -123,14 +115,6 @@ export default function Achievements() {
                             >
                               <FileText size={12} />
                               <span>View PDF</span>
-                            </a>
-                            <a
-                              href={mod.pdfUrl}
-                              download={mod.downloadName || true}
-                              className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-[#f5f0e8] hover:bg-[#eae2d7] text-[#1f1c19] border border-[#ded3c6] hover:border-[#c5b19e] text-[11px] font-semibold transition-colors"
-                            >
-                              <Download size={12} />
-                              <span>Download</span>
                             </a>
                           </div>
                         </div>
