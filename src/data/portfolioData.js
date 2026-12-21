@@ -158,29 +158,16 @@ export const certifications = [
     downloadName: "DataCamp-SQL-Associate-SQA0013088200147.pdf"
   },
   {
-    title: "Microsoft Learn: Cybersecurity Fundamentals",
-    issuer: "Microsoft Learn",
-    year: "2025",
-    category: "Security",
-    badge: "Credential",
-    description: "Completed comprehensive training modules covering Cryptography, Network Security, Endpoint Security, and Authentication & Authorization principles."
-  },
-  {
-    title: "Data Science Workshop",
-    issuer: "Top Engineers - India",
-    location: "IIT Madras Research Park, Chennai",
-    year: "2025",
-    category: "Data Science",
-    badge: "Hands-on Workshop",
-    description: "Participated in an intensive hands-on workshop focused on statistical modeling, data preprocessing pipelines, and practical machine learning applications."
-  },
-  {
-    title: "Mobile Application Development with Flutter",
-    issuer: "Kongu Engineering College",
-    year: "2025",
-    category: "Mobile Systems",
-    badge: "Workshop",
-    description: "Hands-on engineering workshop exploring cross-platform mobile architecture, reactive widget trees, and state management in Flutter."
+    title: "Introduction to Artificial Intelligence",
+    issuer: "Simplilearn SkillUP",
+    year: "2026",
+    issuedDate: "March 17, 2026",
+    credentialId: "9970589",
+    category: "AI",
+    badge: "Course Certificate",
+    description: "Successfully completed the Introduction to Artificial Intelligence online course on Simplilearn SkillUP.",
+    pdfUrl: "/certificates/simplilearn-intro-to-ai.pdf",
+    downloadName: "Simplilearn-Intro-to-AI-9970589.pdf"
   },
   {
     title: "Dayflow HRMS | Odoo Hackathon",
@@ -189,6 +176,138 @@ export const certifications = [
     category: "Hackathon",
     badge: "Hackathon Entry",
     description: "Designed, engineered, and pitched the Dayflow full-stack enterprise HRMS platform under rapid competition deadlines."
+  },
+  {
+    title: "Java Training",
+    issuer: "EduPyramids, SINE, IIT Bombay (Spoken Tutorial)",
+    year: "2025",
+    issuedDate: "November 21, 2025",
+    credentialId: "4080148BRF",
+    category: "Programming",
+    badge: "Credits: 4 • 67.50%",
+    description: "Completed the Spoken Tutorial Java Training and passed the remotely conducted IIT Bombay online exam at Karpagam College of Engineering (4 credits, score 67.50%).",
+    pdfUrl: "/certificates/iit-bombay-java-training.pdf",
+    downloadName: "IIT-Bombay-Java-Training-4080148BRF.pdf"
+  },
+  {
+    title: "Mobile Application Development with Flutter",
+    issuer: "Kongu Engineering College",
+    location: "Perundurai, Erode",
+    year: "2025",
+    issuedDate: "October 25, 2025",
+    category: "Mobile Systems",
+    badge: "Workshop",
+    description: "Attended the National-Level Workshop on Mobile Application Development with Flutter organized by the Department of IT in association with IIPC and Centre of Excellence in Data Science.",
+    pdfUrl: "/certificates/kongu-flutter-workshop.pdf",
+    downloadName: "Kongu-Flutter-Workshop-2025.pdf"
+  },
+  {
+    title: "Microsoft Learn: Cybersecurity Fundamentals",
+    issuer: "Microsoft Learn",
+    year: "2025",
+    issuedDate: "October 12, 2025",
+    category: "Security",
+    badge: "4 Modules Verified",
+    description: "Completed Microsoft Learn modules covering Cryptography, Device-based Threats & Controls, Network-based Threats & Mitigations, and Authentication & Authorization in Cybersecurity.",
+    pdfLinks: [
+      {
+        label: "Cryptography",
+        credentialId: "37n8z8vh",
+        pdfUrl: "/certificates/microsoft-learn-cryptography.pdf",
+        downloadName: "Microsoft-Learn-Cryptography-37n8z8vh.pdf"
+      },
+      {
+        label: "Device Threats",
+        credentialId: "elb4g9sp",
+        pdfUrl: "/certificates/microsoft-learn-device-threats.pdf",
+        downloadName: "Microsoft-Learn-Device-Threats-elb4g9sp.pdf"
+      },
+      {
+        label: "Network Threats",
+        credentialId: "ypza4vpr",
+        pdfUrl: "/certificates/microsoft-learn-network-threats.pdf",
+        downloadName: "Microsoft-Learn-Network-Threats-ypza4vpr.pdf"
+      },
+      {
+        label: "Auth & Access",
+        credentialId: "nmrxqynf",
+        pdfUrl: "/certificates/microsoft-learn-auth-cybersecurity.pdf",
+        downloadName: "Microsoft-Learn-Auth-Cybersecurity-nmrxqynf.pdf"
+      }
+    ]
+  },
+  {
+    title: "Write Effective Prompts to Achieve Optimal Results",
+    issuer: "Microsoft Learn",
+    year: "2025",
+    issuedDate: "October 12, 2025",
+    credentialId: "vtpqt99m",
+    category: "AI",
+    badge: "Achievement",
+    description: "Completed the Microsoft Learn module on writing effective prompts to achieve optimal results.",
+    pdfUrl: "/certificates/microsoft-learn-effective-prompts.pdf",
+    downloadName: "Microsoft-Learn-Effective-Prompts-vtpqt99m.pdf"
+  },
+  {
+    title: "Introduction to Prompt Engineering",
+    issuer: "Simplilearn SkillUP",
+    year: "2025",
+    issuedDate: "July 29, 2025",
+    credentialId: "8703821",
+    category: "AI",
+    badge: "Course Certificate",
+    description: "Successfully completed the Introduction to Prompt Engineering online course on Simplilearn SkillUP.",
+    pdfUrl: "/certificates/simplilearn-prompt-engineering.pdf",
+    downloadName: "Simplilearn-Prompt-Engineering-8703821.pdf"
+  },
+  {
+    title: "Data Science Workshop",
+    issuer: "Top Engineers - India",
+    location: "IIT Madras Research Park, Chennai",
+    year: "2025",
+    issuedDate: "July 19, 2025",
+    category: "Data Science",
+    badge: "Hands-on Workshop",
+    description: "Participated in the Data Science Workshop conducted by Top Engineers - India at IIT Madras Research Park, Chennai.",
+    pdfUrl: "/certificates/top-engineers-data-science-workshop.pdf",
+    downloadName: "Top-Engineers-Data-Science-Workshop-2025.pdf"
+  },
+  {
+    title: "Introduction to the Fundamentals of Databases",
+    issuer: "Simplilearn SkillUP",
+    year: "2025",
+    issuedDate: "July 13, 2025",
+    credentialId: "8620904",
+    category: "Database",
+    badge: "Course Certificate",
+    description: "Successfully completed the Introduction to the Fundamentals of Databases online course on Simplilearn SkillUP.",
+    pdfUrl: "/certificates/simplilearn-fundamentals-of-databases.pdf",
+    downloadName: "Simplilearn-Fundamentals-of-Databases-8620904.pdf"
+  },
+  {
+    title: "MongoDB Basics for Students",
+    issuer: "MongoDB",
+    year: "2025",
+    issuedDate: "June 25, 2025",
+    credentialId: "S4YHn0e8",
+    verifyUrl: "https://www.credly.com/go/S4YHn0e8",
+    category: "Database",
+    badge: "Credly Badge",
+    description: "Earned the official MongoDB Basics for Students skill badge issued by MongoDB and verifiable on Credly.",
+    pdfUrl: "/certificates/mongodb-basics-for-students.pdf",
+    downloadName: "MongoDB-Basics-for-Students-Badge.pdf"
+  },
+  {
+    title: "HTML Training",
+    issuer: "Spoken Tutorial Project, IIT Bombay",
+    year: "2025",
+    issuedDate: "March 21, 2025",
+    credentialId: "40801485SK",
+    category: "Web Development",
+    badge: "Credits: 1 • 80.00%",
+    description: "Completed the Spoken Tutorial HTML Training and passed the remotely conducted IIT Bombay online exam at Karpagam College of Engineering (1 credit, score 80.00%).",
+    pdfUrl: "/certificates/iit-bombay-html-training.pdf",
+    downloadName: "IIT-Bombay-HTML-Training-40801485SK.pdf"
   }
 ];
 

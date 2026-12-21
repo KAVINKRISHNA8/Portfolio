@@ -1,5 +1,5 @@
 import React from 'react';
-import { Award, ShieldCheck, Cpu, Smartphone, Trophy, CheckCircle2, Database, FileText, Download } from 'lucide-react';
+import { Award, ShieldCheck, Cpu, Smartphone, Trophy, CheckCircle2, Database, FileText, Download, Sparkles, Code2, Globe, ExternalLink } from 'lucide-react';
 import { certifications } from '../data/portfolioData';
 
 const iconByCategory = {
@@ -8,6 +8,9 @@ const iconByCategory = {
   'Data Science': Cpu,
   'Mobile Systems': Smartphone,
   Hackathon: Trophy,
+  AI: Sparkles,
+  Programming: Code2,
+  'Web Development': Globe,
 };
 
 export default function Achievements() {
@@ -84,6 +87,54 @@ export default function Achievements() {
                         <Download size={14} />
                         <span>Download</span>
                       </a>
+                      {item.verifyUrl && (
+                        <a
+                          href={item.verifyUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-[#fbf9f5] hover:bg-[#f5f0e8] text-[#5c544d] hover:text-[#1f1c19] border border-[#e8dfd5] hover:border-[#c5b19e] text-xs font-medium transition-colors"
+                        >
+                          <ExternalLink size={13} />
+                          <span>Verify</span>
+                        </a>
+                      )}
+                    </div>
+                  )}
+
+                  {item.pdfLinks && item.pdfLinks.length > 0 && (
+                    <div className="mb-4 space-y-2">
+                      {item.pdfLinks.map((mod, mIdx) => (
+                        <div
+                          key={mIdx}
+                          className="flex flex-wrap items-center justify-between gap-2 px-3 py-2 rounded-xl bg-[#fbf9f5] border border-[#e8dfd5]"
+                        >
+                          <div className="min-w-0">
+                            <span className="text-xs font-semibold text-[#1f1c19]">{mod.label}</span>
+                            {mod.credentialId && (
+                              <span className="ml-2 text-[10px] font-mono text-[#8c7b6c]">{mod.credentialId}</span>
+                            )}
+                          </div>
+                          <div className="flex items-center gap-1.5 shrink-0">
+                            <a
+                              href={mod.pdfUrl}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-[#1f1c19] hover:bg-[#38332e] text-[#fbf9f5] text-[11px] font-semibold transition-colors"
+                            >
+                              <FileText size={12} />
+                              <span>View PDF</span>
+                            </a>
+                            <a
+                              href={mod.pdfUrl}
+                              download={mod.downloadName || true}
+                              className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-[#f5f0e8] hover:bg-[#eae2d7] text-[#1f1c19] border border-[#ded3c6] hover:border-[#c5b19e] text-[11px] font-semibold transition-colors"
+                            >
+                              <Download size={12} />
+                              <span>Download</span>
+                            </a>
+                          </div>
+                        </div>
+                      ))}
                     </div>
                   )}
                 </div>
