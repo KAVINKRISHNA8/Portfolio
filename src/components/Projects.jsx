@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { CheckCircle2, ArrowRight, X } from 'lucide-react';
+import { CheckCircle2, ArrowRight, ExternalLink, X } from 'lucide-react';
 import { GithubIcon } from './Icons';
 import { projects } from '../data/portfolioData';
 
@@ -75,16 +75,29 @@ export default function Projects() {
               </div>
 
               {/* Bottom Actions */}
-              <div className="pt-5 border-t border-[#e8dfd5] flex items-center justify-between gap-3">
-                <a
-                  href={project.githubUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex items-center gap-2 text-xs font-semibold text-[#5c544d] hover:text-[#1f1c19] transition-colors py-2 px-3 rounded-lg hover:bg-[#f5f0e8] border border-transparent hover:border-[#e8dfd5]"
-                >
-                  <GithubIcon size={16} />
-                  <span>View Repository</span>
-                </a>
+              <div className="pt-5 border-t border-[#e8dfd5] flex flex-wrap items-center justify-between gap-3">
+                <div className="flex flex-wrap items-center gap-2">
+                  <a
+                    href={project.githubUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex items-center gap-2 text-xs font-semibold text-[#5c544d] hover:text-[#1f1c19] transition-colors py-2 px-3 rounded-lg hover:bg-[#f5f0e8] border border-transparent hover:border-[#e8dfd5]"
+                  >
+                    <GithubIcon size={16} />
+                    <span>View Repository</span>
+                  </a>
+                  {project.liveUrl && project.liveUrl.startsWith('http') && (
+                    <a
+                      href={project.liveUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="flex items-center gap-1.5 text-xs font-semibold text-[#443a32] hover:text-[#1f1c19] transition-colors py-2 px-3 rounded-lg bg-[#f5f0e8] border border-[#e8dfd5] hover:border-[#c5b19e]"
+                    >
+                      <ExternalLink size={14} />
+                      <span>Live Site</span>
+                    </a>
+                  )}
+                </div>
 
                 <button
                   onClick={() => setActiveModalProject(project)}
@@ -156,7 +169,18 @@ export default function Projects() {
                 ))}
               </div>
 
-              <div className="flex items-center justify-end gap-3 pt-4 border-t border-[#e8dfd5]">
+              <div className="flex flex-wrap items-center justify-end gap-3 pt-4 border-t border-[#e8dfd5]">
+                {activeModalProject.liveUrl && activeModalProject.liveUrl.startsWith('http') && (
+                  <a
+                    href={activeModalProject.liveUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="px-4 py-2 rounded-xl bg-[#ede5dc] text-[#1f1c19] border border-[#ded3c6] text-xs font-semibold hover:border-[#c5b19e] transition-colors flex items-center gap-2"
+                  >
+                    <ExternalLink size={14} />
+                    <span>Live Site</span>
+                  </a>
+                )}
                 <a
                   href={activeModalProject.githubUrl}
                   target="_blank"
