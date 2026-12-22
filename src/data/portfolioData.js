@@ -123,7 +123,7 @@ export const projects = [
     ],
     techStack: ["React 18", "Vite", "Tailwind CSS", "Node.js", "Express", "Netlify Functions", "Netlify Blobs", "Recharts", "REST APIs"],
     githubUrl: "https://github.com/KAVINKRISHNA8/codesquad",
-    liveUrl: "https://codesquad-tracker.netlify.app"
+    liveUrl: "https://codesquad-v2-production.up.railway.app/"
   },
   {
     id: "smart-retail-platform",
