@@ -158,6 +158,23 @@ export const projects = [
     techStack: ["Python", "YOLOv8s", "DeepFace", "Facenet512", "OpenCV", "Tkinter", "MySQL", "JSON / CSV"],
     githubUrl: "https://github.com/KAVINKRISHNA8/human_detector_faces",
     liveUrl: "#contact"
+  },
+  {
+    id: "codesquad-tracker",
+    title: "CodeSquad - Competitive Coding Streak & Batch Progress Tracker",
+    subtitle: "Automated LeetCode/GFG Sync, Role-Based Batches & Real-Time Alerts",
+    year: "2026",
+    badge: "Full-Stack Web App",
+    description: "A collaborative competitive programming tracker that unifies LeetCode and GeeksforGeeks progress with automated submission syncing, role-based Batch & Group management, daily problem assignments, and deadline alerts.",
+    keyPoints: [
+      "Built automated LeetCode & GeeksforGeeks profile syncing with per-problem completion matching, 84-day consistency heatmaps, and General + per-Batch leaderboards.",
+      "Implemented 3-tier Role-Based Access Control (Admin, Officer, User) featuring email-verified Officer approvals, shareable invite links, and Batch-scoped visibility isolation.",
+      "Engineered per-Batch daily problem assignment workflows, Batch-wise analytics dashboards, and configurable deadline/webhook alerts (Discord/Slack & browser chimes).",
+      "Deployed a dual-runtime architecture supporting local Express persistence and serverless Netlify Functions backed by Netlify Blobs."
+    ],
+    techStack: ["React 18", "Vite", "Tailwind CSS", "Node.js", "Express", "Netlify Functions", "Netlify Blobs", "Recharts", "REST APIs"],
+    githubUrl: "https://github.com/KAVINKRISHNA8/codesquad",
+    liveUrl: "https://codesquad-tracker.netlify.app"
   }
 ];
 
